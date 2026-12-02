@@ -1,6 +1,6 @@
 # deepseek-search
 
-DeepSeek Search & Fetch API 的命令行工具，同时打包为 agent skill。提供 `search`（网页搜索，结果带质量信号）和 `fetch`（网页正文抓取，输出 Markdown）两个命令。零 npm 依赖，只使用 Node.js 内置模块。
+DeepSeek Search & Fetch API 的命令行工具，同时打包为 agent skill。提供 `search`（网页搜索，结果带质量信号）和 `fetch`（网页正文抓取，输出 Markdown）两个核心命令。零 npm 依赖，只使用 Node.js 内置模块。
 
 ## 简介
 
