@@ -1,0 +1,3 @@
+#!/bin/sh
+# deepseek-search shim (Git Bash) — forwards to deepseek-search.mjs in the same directory
+exec node "$(dirname -- "$0")/deepseek-search.mjs" "$@"
